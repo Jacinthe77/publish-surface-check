@@ -1,0 +1,63 @@
+name: Surface report / 报告一条发布面事实
+description: Report a verified fact about a publishing feature on an exact platform surface.
+title: "[surface] platform / surface / feature"
+labels: ["surface-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        门槛：你在那个确切的表面上亲自核实过，或有可引用的创作者实测。传闻不收。
+  - type: input
+    id: platform
+    attributes:
+      label: Platform（平台，kebab-case）
+      placeholder: douyin
+    validations:
+      required: true
+  - type: input
+    id: surface
+    attributes:
+      label: Surface（表面，kebab-case）
+      placeholder: web-creator-center
+    validations:
+      required: true
+  - type: input
+    id: feature
+    attributes:
+      label: Feature（功能，kebab-case）
+      placeholder: interactive-space-anchor
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status（状态）
+      options:
+        - supported
+        - unsupported
+        - partial
+        - unknown
+    validations:
+      required: true
+  - type: input
+    id: verified_at
+    attributes:
+      label: Verified at（核实日期，YYYY-MM-DD）
+      placeholder: "2026-12-23"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source（来源：亲历说明或可引用链接）
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How（supported 时必填：具体入口路径）
+      placeholder: "Publish page -> add tag -> mini program -> ..."
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes（备注：坑、限制、账号类型等）
