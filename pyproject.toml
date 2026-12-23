@@ -24,3 +24,7 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 publish_surface_check = ["surfaces.json"]
+
+[project.urls]
+Homepage = "https://github.com/Jacinthe77/publish-surface-check"
+Repository = "https://github.com/Jacinthe77/publish-surface-check"
