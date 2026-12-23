@@ -9,6 +9,21 @@ plus a CLI gate for agents and creators publishing to Chinese platforms.**
 这个仓库把这类知识做成结构化数据：平台 × 表面（网页/App/创作中心/草稿箱）× 功能，
 每条都带核实日期、来源和置信度。查不到就是「未知」，永远不默认放行。
 
+## 安装
+
+```bash
+pip install git+https://github.com/Jacinthe77/publish-surface-check
+```
+
+需要 Python 3.10+，零第三方依赖。装好后：
+
+```bash
+publish-surface-check check --platform douyin --feature interactive-space-anchor
+publish-surface-check list
+```
+
+不想装也可以直接用仓库里的数据：`data/surfaces.json`。
+
 ```bash
 publish-surface-check check --platform douyin --feature interactive-space-anchor
 # [NO  ] douyin / web-creator-center / interactive-space-anchor
